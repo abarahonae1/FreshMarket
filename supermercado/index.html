@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — Tu supermercado online. Los mejores precios en frutas, bebidas, lácteos y snacks. Compra fresco, compra inteligente.">
+  <title>FreshMart — Tu Supermercado Online</title>
+
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    
+    .hero__content > * {
+      animation: fadeInUp 0.7s ease both;
+    }
+    .hero__content .hero__badge       { animation-delay: 0.1s; }
+    .hero__content .hero__title       { animation-delay: 0.2s; }
+    .hero__content .hero__description { animation-delay: 0.3s; }
+    .hero__content .hero__cta         { animation-delay: 0.4s; }
+    .hero__content .hero__stats       { animation-delay: 0.5s; }
+    .hero__image                      { animation: fadeIn 1s ease 0.3s both; }
+  </style>
+</head>
+<body>
+
+
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <nav class="navbar__inner">
+
+        <!-- Logo -->
+        <a href="index.html" class="navbar__logo">
+          <div class="navbar__logo-icon">🛒</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">FreshMart</span>
+            <span class="navbar__logo-tagline">Fresco cada día</span>
+          </div>
+        </a>
+
+      
+        <div class="navbar__search">
+          <div class="search-box">
+            <span class="search-box__icon">🔍</span>
+            <input class="search-box__input" type="text" placeholder="Busca productos, marcas y categorías...">
+            <button class="search-box__btn">Buscar</button>
+          </div>
+        </div>
+
+        
+        <ul class="navbar__menu">
+          <li><a href="index.html"    class="navbar__link">Inicio</a></li>
+          <li><a href="frutas.html"   class="navbar__link">🍎 Frutas</a></li>
+          <li><a href="bebidas.html"  class="navbar__link">🥤 Bebidas</a></li>
+          <li><a href="lacteos.html"  class="navbar__link">🥛 Lácteos</a></li>
+          <li><a href="snacks.html"   class="navbar__link">🍿 Snacks</a></li>
+        </ul>
+
+        
+        <div class="navbar__actions">
+          <a href="carrito.html" class="nav-icon-btn" title="Carrito de compras">
+            🛒
+            <span class="badge-count">0</span>
+          </a>
+          <a href="perfil.html" class="nav-icon-btn" title="Mi perfil">
+            👤
+          </a>
+        
+          <button class="navbar__hamburger" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- Espaciado para el navbar fijo -->
+  <div class="navbar-offset"></div>
+
+  <section class="hero">
+    <!-- Fondo -->
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="container">
+      <div class="hero__inner">
+
+        <!-- Contenido de texto -->
+        <div class="hero__content">
+          <span class="hero__badge">🔥 Oferta de la semana</span>
+
+          <h1 class="hero__title">
+            Las mejores<br>
+            <span>ofertas frescas</span><br>
+            de la semana
+          </h1>
+
+          <p class="hero__description">
+            Descubre cientos de productos frescos al mejor precio.
+            Envío rápido, calidad garantizada y los mejores descuentos
+            directo a tu mesa.
+          </p>
+
+          <div class="hero__cta">
+            <a href="frutas.html" class="btn btn--accent btn--lg">
+              🛒 Comprar ahora
+            </a>
+            <a href="#categorias" class="btn btn--white btn--lg">
+              Ver categorías
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-counter data-target="2500" data-suffix="+">2500+</span>
+              <span class="hero__stat-label">Productos</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-counter data-target="15000" data-suffix="+">15k+</span>
+              <span class="hero__stat-label">Clientes felices</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-counter data-target="50" data-suffix="%">50%</span>
+              <span class="hero__stat-label">Descuento máx.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__image">
+          <div class="hero__img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=600&q=80&fit=crop"
+              alt="Productos frescos FreshMart"
+              class="hero__img-main"
+              loading="eager"
+            >
+
+            <div class="hero__img-badge hero__img-badge--discount">
+              <span class="badge-big">50%</span>
+              <span class="badge-label">descuento</span>
+            </div>
+
+            <div class="hero__img-badge hero__img-badge--delivery">
+              <span class="badge-icon">🚚</span>
+              <div class="badge-info">
+                <span class="badge-title">Envío gratis</span>
+                <span class="badge-sub">En compras +Q200</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="promos section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">🏷️ Promociones especiales</span>
+        <h2 class="section-title">Ofertas que no puedes perderte</h2>
+        <p class="section-subtitle">Descuentos exclusivos por tiempo limitado. ¡Aprovecha antes de que se agoten!</p>
+      </div>
+
+      <div class="promos__grid">
+
+        <div class="promo-card">
+          <img
+            src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=400&q=80&fit=crop"
+            alt="Descuento 50%"
+            class="promo-card__img"
+            loading="lazy"
+          >
+          <span class="promo-card__badge">-50%</span>
+          <div class="promo-card__body">
+            <h3 class="promo-card__title">Frutas Tropicales</h3>
+            <p class="promo-card__desc">La mejor selección de frutas frescas importadas</p>
+            <div class="promo-card__prices">
+              <span class="price-old">Q45.00</span>
+              <span class="price-new">Q22.50</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 2: 2x1 -->
+        <div class="promo-card">
+          <img
+            src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80&fit=crop"
+            alt="Oferta 2x1"
+            class="promo-card__img"
+            loading="lazy"
+          >
+          <span class="promo-card__badge">2×1</span>
+          <div class="promo-card__body">
+            <h3 class="promo-card__title">Bebidas Refrescantes</h3>
+            <p class="promo-card__desc">Lleva dos y paga solo uno en bebidas seleccionadas</p>
+            <div class="promo-card__prices">
+              <span class="price-old">Q28.00</span>
+              <span class="price-new">Q14.00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 3: Nuevos -->
+        <div class="promo-card">
+          <img
+            src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=400&q=80&fit=crop"
+            alt="Productos Nuevos"
+            class="promo-card__img"
+            loading="lazy"
+          >
+          <span class="promo-card__badge" style="background: var(--color-info);">NUEVO</span>
+          <div class="promo-card__body">
+            <h3 class="promo-card__title">Línea Láctea Premium</h3>
+            <p class="promo-card__desc">Nuevos productos lácteos de alta calidad llegaron</p>
+            <div class="promo-card__prices">
+              <span class="price-old">Q38.00</span>
+              <span class="price-new">Q28.00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promo 4: Semanal -->
+        <div class="promo-card">
+          <img
+            src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=400&q=80&fit=crop"
+            alt="Oferta Semanal"
+            class="promo-card__img"
+            loading="lazy"
+          >
+          <span class="promo-card__badge" style="background: var(--color-accent);">SEMANAL</span>
+          <div class="promo-card__body">
+            <h3 class="promo-card__title">Snacks y Botanas</h3>
+            <p class="promo-card__desc">Toda la línea de snacks con descuento especial</p>
+            <div class="promo-card__prices">
+              <span class="price-old">Q32.00</span>
+              <span class="price-new">Q19.00</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="categories section-padding" id="categorias">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">📦 Nuestras categorías</span>
+        <h2 class="section-title">Explora por categoría</h2>
+        <p class="section-subtitle">Todo lo que necesitas organizado para que encuentres fácilmente lo que buscas</p>
+      </div>
+
+      <div class="categories__grid">
+
+        <a href="frutas.html" class="category-card">
+          <img
+            src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=600&q=80&fit=crop"
+            alt="Frutas"
+            class="category-card__img"
+            loading="lazy"
+          >
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <span class="category-card__icon">🍎</span>
+            <h3 class="category-card__name">Frutas</h3>
+            <p class="category-card__count">+20 productos frescos</p>
+            <span class="category-card__link">Ver productos →</span>
+          </div>
+        </a>
+
+        <!-- Bebidas -->
+        <a href="bebidas.html" class="category-card">
+          <img
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80&fit=crop"
+            alt="Bebidas"
+            class="category-card__img"
+            loading="lazy"
+          >
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <span class="category-card__icon">🥤</span>
+            <h3 class="category-card__name">Bebidas</h3>
+            <p class="category-card__count">+30 opciones refrescantes</p>
+            <span class="category-card__link">Ver productos →</span>
+          </div>
+        </a>
+
+        <!-- Lácteos -->
+        <a href="lacteos.html" class="category-card">
+          <img
+            src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=600&q=80&fit=crop"
+            alt="Lácteos"
+            class="category-card__img"
+            loading="lazy"
+          >
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <span class="category-card__icon">🥛</span>
+            <h3 class="category-card__name">Lácteos</h3>
+            <p class="category-card__count">+15 productos del campo</p>
+            <span class="category-card__link">Ver productos →</span>
+          </div>
+        </a>
+
+        <!-- Snacks -->
+        <a href="snacks.html" class="category-card">
+          <img
+            src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=600&q=80&fit=crop"
+            alt="Snacks"
+            class="category-card__img"
+            loading="lazy"
+          >
+          <div class="category-card__overlay"></div>
+          <div class="category-card__body">
+            <span class="category-card__icon">🍿</span>
+            <h3 class="category-card__name">Snacks</h3>
+            <p class="category-card__count">+25 botanas irresistibles</p>
+            <span class="category-card__link">Ver productos →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-products section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">⭐ Lo más vendido</span>
+        <h2 class="section-title">Productos destacados</h2>
+        <p class="section-subtitle">Los favoritos de nuestros clientes, seleccionados con la mejor calidad</p>
+      </div>
+
+      <div class="products-grid">
+
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80&fit=crop" alt="Manzanas Rojas" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--popular">Popular</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Frutas</span>
+            <h3 class="product-card__name">Manzanas Rojas Premium</h3>
+            <p class="product-card__desc">Manzanas rojas importadas, crujientes y dulces. Por unidad.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q5.00</span>
+                <span class="price-old">Q7.50</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p001"
+                data-product-name="Manzanas Rojas Premium"
+                data-product-price="5.00"
+                data-product-image="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80&fit=crop" alt="Coca-Cola" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--offer">Oferta</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Bebidas</span>
+            <h3 class="product-card__name">Coca-Cola 2.5L</h3>
+            <p class="product-card__desc">Refresco de cola clásico, presentación familiar 2.5 litros.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q18.50</span>
+                <span class="price-old">Q24.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p002"
+                data-product-name="Coca-Cola 2.5L"
+                data-product-price="18.50"
+                data-product-image="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80&fit=crop" alt="Leche Entera" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--new">Nuevo</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Lácteos</span>
+            <h3 class="product-card__name">Leche Entera 1L</h3>
+            <p class="product-card__desc">Leche entera pasteurizada, rica en calcio y vitaminas esenciales.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q12.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p003"
+                data-product-name="Leche Entera 1L"
+                data-product-price="12.00"
+                data-product-image="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+          <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&q=80&fit=crop" alt="Papas Fritas" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--popular">Popular</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Snacks</span>
+            <h3 class="product-card__name">Papas Fritas Clásicas</h3>
+            <p class="product-card__desc">Papas fritas originales, crujientes y saladas, bolsa 200g.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q14.00</span>
+                <span class="price-old">Q18.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p004"
+                data-product-name="Papas Fritas Clásicas"
+                data-product-price="14.00"
+                data-product-image="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&q=80&fit=crop" alt="Bananos" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--organic">Orgánico</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Frutas</span>
+            <h3 class="product-card__name">Bananos Maduros</h3>
+            <p class="product-card__desc">Manojo de bananos tropicales maduros, ricos en potasio.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q8.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p005"
+                data-product-name="Bananos Maduros"
+                data-product-price="8.00"
+                data-product-image="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=400&q=80&fit=crop" alt="Queso Fresco" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--offer">Oferta</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Lácteos</span>
+            <h3 class="product-card__name">Queso Fresco 250g</h3>
+            <p class="product-card__desc">Queso fresco artesanal, suave y cremoso, ideal para cocinar.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q22.00</span>
+                <span class="price-old">Q30.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p006"
+                data-product-name="Queso Fresco 250g"
+                data-product-price="22.00"
+                data-product-image="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400&q=80&fit=crop" alt="Chocolates" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--new">Nuevo</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Snacks</span>
+            <h3 class="product-card__name">Chocolates Surtidos</h3>
+            <p class="product-card__desc">Caja de chocolates surtidos premium, perfectos para regalar.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q35.00</span>
+                <span class="price-old">Q45.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p007"
+                data-product-name="Chocolates Surtidos"
+                data-product-price="35.00"
+                data-product-image="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80&fit=crop" alt="Café Premium" class="product-card__img" loading="lazy">
+            <div class="product-card__badges">
+              <span class="badge badge--popular">Popular</span>
+            </div>
+            <button class="product-card__wishlist" title="Agregar a favoritos">🤍</button>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Bebidas</span>
+            <h3 class="product-card__name">Café Guatemalteco 250g</h3>
+            <p class="product-card__desc">Café molido de altura, 100% guatemalteco, aroma intenso.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price-new">Q45.00</span>
+                <span class="price-old">Q55.00</span>
+              </div>
+              <button class="product-card__add-btn"
+                data-add-cart
+                data-product-id="p008"
+                data-product-name="Café Guatemalteco 250g"
+                data-product-price="45.00"
+                data-product-image="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80">
+                + Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Botón "Ver más" -->
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="frutas.html" class="btn btn--outline btn--lg">Ver todos los productos →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">💬 Testimonios</span>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.7)">Más de 15,000 familias confían en FreshMart cada semana</p>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-card__text">"FreshMart ha cambiado la forma en que hago mis compras. Los precios son increíbles y los productos siempre llegan frescos. ¡No cambio por nada!"</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b647?w=100&q=80&fit=crop&crop=face" alt="María González" class="testimonial-card__avatar" loading="lazy">
+            <div>
+              <span class="testimonial-card__name">María González</span>
+              <span class="testimonial-card__role">Cliente desde 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-card__text">"Excelente variedad y precios muy competitivos. Me gusta que puedo encontrar todo en un solo lugar, desde frutas hasta snacks para mis hijos."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&fit=crop&crop=face" alt="Carlos Méndez" class="testimonial-card__avatar" loading="lazy">
+            <div>
+              <span class="testimonial-card__name">Carlos Méndez</span>
+              <span class="testimonial-card__role">Cliente frecuente</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-card__text">"La calidad de los lácteos es insuperable. La leche y el yogurt son de primera. Además el servicio al cliente es muy atento. 100% recomendado."</p>
+          <div class="testimonial-card__author">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80&fit=crop&crop=face" alt="Ana Pérez" class="testimonial-card__avatar" loading="lazy">
+            <div>
+              <span class="testimonial-card__name">Ana Pérez</span>
+              <span class="testimonial-card__role">Clienta VIP</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter section-padding">
+    <div class="container">
+      <div class="newsletter__box">
+
+        <div class="newsletter__content">
+          <span class="section-badge">📧 Newsletter</span>
+          <h2 class="section-title">Recibe ofertas exclusivas</h2>
+          <p class="section-subtitle">Suscríbete y sé el primero en enterarte de nuestras promociones, descuentos especiales y productos nuevos.</p>
+        </div>
+
+        <form class="newsletter__form" onsubmit="event.preventDefault(); showToast('📧 ¡Gracias! Suscripción exitosa.'); this.reset();">
+          <div class="newsletter__input-group">
+            <span class="newsletter__icon">📧</span>
+            <input class="newsletter__input" type="email" placeholder="tu@correo.com" required>
+            <button class="newsletter__btn" type="submit">Suscribirme</button>
+          </div>
+          <p class="newsletter__disclaimer">
+            🔒 Sin spam. Solo las mejores ofertas. Puedes cancelar en cualquier momento.
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        
+        <div class="footer__brand">
+          <div class="footer__brand-icon">🛒</div>
+          <h3 class="footer__brand-name">FreshMart</h3>
+          <p class="footer__brand-desc">Tu supermercado de confianza. Productos frescos, precios justos y la mejor experiencia de compra para toda tu familia.</p>
+          <div class="footer__social">
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="Instagram">📸</a>
+            <a href="#" class="social-link" title="Twitter">🐦</a>
+            <a href="#" class="social-link" title="WhatsApp">💬</a>
+            <a href="#" class="social-link" title="YouTube">▶️</a>
+          </div>
+        </div>
+
+      
+        <div>
+          <h4 class="footer__col-title">Links Rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"   class="footer__link">Inicio</a></li>
+            <li><a href="frutas.html"  class="footer__link">Frutas</a></li>
+            <li><a href="bebidas.html" class="footer__link">Bebidas</a></li>
+            <li><a href="lacteos.html" class="footer__link">Lácteos</a></li>
+            <li><a href="snacks.html"  class="footer__link">Snacks</a></li>
+            <li><a href="carrito.html" class="footer__link">Carrito</a></li>
+            <li><a href="perfil.html"  class="footer__link">Mi Perfil</a></li>
+          </ul>
+        </div>
+
+    
+        <div>
+          <h4 class="footer__col-title">Información</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Sobre nosotros</a></li>
+            <li><a href="#" class="footer__link">Política de privacidad</a></li>
+            <li><a href="#" class="footer__link">Términos y condiciones</a></li>
+            <li><a href="#" class="footer__link">Preguntas frecuentes</a></li>
+            <li><a href="#" class="footer__link">Política de devoluciones</a></li>
+            <li><a href="#" class="footer__link">Trabaja con nosotros</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📍</span>
+            <span>5a Avenida 14-55, Zona 10, Ciudad de Guatemala</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <span>+502 3099-5232</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📧</span>
+            <span>jmarroquino8@miumg.edu.gt</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">🕒</span>
+            <span>Lun–Sáb: 7:00am – 9:00pm<br>Dom: 8:00am – 6:00pm</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2025 FreshMart. Todos los derechos reservados. Desarrollado con ❤️ en Guatemala, de la Mariano Gálvez de San José para el mundooo.</p>
+
+          <div class="footer__team">
+            <p class="footer__team-title">👨‍🎓 Integrantes del Grupo:</p>
+            <div class="footer__team-member">
+          <div class="footer__team-member"><span>Jorge Daniel Marroquín Ochoa </span><span class="carnet">Carné: 3190-26-19386</span></div>
+            <div class="footer__team-member"><span>Pilar de los Angeles Rasique Salazar</span><span class="carnet">Carné: 3190-26-26966</span></div>
+            <div class="footer__team-member"><span>Anthony Josimar Barahona Escobar</span><span class="carnet">Carné: 3190-26-25937</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

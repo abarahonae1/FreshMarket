@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — Tu carrito de compras. Revisa tus productos y finaliza tu pedido de forma segura.">
+  <title>Carrito de Compras — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <nav class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <div class="navbar__logo-icon">🛒</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">FreshMart</span>
+            <span class="navbar__logo-tagline">Fresco cada día</span>
+          </div>
+        </a>
+        <div class="navbar__search">
+          <div class="search-box">
+            <span class="search-box__icon">🔍</span>
+            <input class="search-box__input" type="text" placeholder="Busca productos, marcas y categorías...">
+            <button class="search-box__btn">Buscar</button>
+          </div>
+        </div>
+        <ul class="navbar__menu">
+          <li><a href="index.html"    class="navbar__link">Inicio</a></li>
+          <li><a href="frutas.html"   class="navbar__link">🍎 Frutas</a></li>
+          <li><a href="bebidas.html"  class="navbar__link">🥤 Bebidas</a></li>
+          <li><a href="lacteos.html"  class="navbar__link">🥛 Lácteos</a></li>
+          <li><a href="snacks.html"   class="navbar__link">🍿 Snacks</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="carrito.html" class="nav-icon-btn active" title="Carrito">🛒<span class="badge-count">0</span></a>
+          <a href="perfil.html"  class="nav-icon-btn" title="Mi perfil">👤</a>
+          <button class="navbar__hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="navbar-offset"></div>
+
+
+  <!-- HERO DEL CARRITO -->
+  <section class="cart-hero">
+    <div class="container">
+      <div class="cart-hero__inner">
+        <div class="cart-hero__left">
+          <div class="cart-hero__icon-box">🛒</div>
+          <div>
+            <h1 class="cart-hero__title">Mi Carrito</h1>
+            <p class="cart-hero__subtitle">
+              <span>🔒</span> Compra segura y garantizada
+            </p>
+          </div>
+        </div>
+        <nav class="cart-hero__breadcrumb">
+          <a href="index.html">Inicio</a>
+          <span>›</span>
+          <span>Carrito</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <section class="cart-section">
+    <div class="container">
+
+      <!-- ESTADO VACÍO (se muestra cuando no hay productos) -->
+      <div id="cart-empty" style="display: none;">
+        <div class="cart-empty">
+          <span class="cart-empty__icon">🛒</span>
+          <h2 class="cart-empty__title">Tu carrito está vacío</h2>
+          <p class="cart-empty__desc">Parece que aún no has agregado productos. ¡Explora nuestras categorías y encuentra algo que te encante!</p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="frutas.html"  class="btn btn--primary btn--lg">🍎 Ver Frutas</a>
+            <a href="bebidas.html" class="btn btn--outline btn--lg">🥤 Ver Bebidas</a>
+            <a href="snacks.html"  class="btn btn--outline btn--lg">🍿 Ver Snacks</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTENIDO DEL CARRITO (se muestra cuando hay productos) -->
+      <div id="cart-main-wrapper">
+        <div class="cart-layout">
+
+          <!-- ================================================
+               PANEL IZQUIERDO — TABLA DE PRODUCTOS
+               ================================================ -->
+          <div class="cart-main">
+
+            <!-- Encabezado -->
+            <div class="cart-table-header">
+              <h2>Productos en tu carrito</h2>
+              <span class="cart-count" id="cart-item-count">0 artículos</span>
+            </div>
+
+            <!-- Tabla -->
+            <div class="cart-table-wrapper">
+              <table class="cart-table">
+                <thead>
+                  <tr>
+                    <th>Producto</th>
+                    <th>Precio unit.</th>
+                    <th class="text-center">Cantidad</th>
+                    <th class="text-right">Total</th>
+                    <th class="text-center">Quitar</th>
+                  </tr>
+                </thead>
+                <tbody id="cart-tbody">
+                  <!-- Renderizado por JavaScript -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Acciones -->
+            <div class="cart-actions">
+              <div class="cart-actions__left">
+                <!-- Cupón de descuento -->
+                <div class="cart-coupon">
+                  <input class="cart-coupon__input" type="text" placeholder="Código de cupón...">
+                  <button class="cart-coupon__btn" onclick="showToast('✅ Cupón aplicado: 5% de descuento', 'success')">
+                    Aplicar
+                  </button>
+                </div>
+              </div>
+              <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                <button id="btn-clear-cart" class="btn btn--outline btn--sm" style="border-color: var(--color-danger); color: var(--color-danger);">
+                  🗑 Vaciar carrito
+                </button>
+                <a href="index.html" class="btn btn--outline btn--sm">← Seguir comprando</a>
+              </div>
+            </div>
+
+            <!-- Productos recomendados -->
+            <div style="background: var(--color-white); border-radius: var(--radius-xl); padding: var(--spacing-xl); box-shadow: var(--shadow-card);">
+              <h3 style="font-size: var(--font-size-base); font-weight: 700; color: var(--color-gray-700); margin-bottom: var(--spacing-lg);">
+                💡 También podría interesarte
+              </h3>
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-md);">
+
+                <div style="border: 1.5px solid var(--color-gray-200); border-radius: var(--radius-lg); overflow: hidden; transition: all var(--transition-base);"
+                     onmouseover="this.style.borderColor='var(--color-primary)'"
+                     onmouseout="this.style.borderColor='var(--color-gray-200)'">
+                  <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=300&q=80&fit=crop" alt="Fresas" style="width:100%; height:90px; object-fit:cover;">
+                  <div style="padding: 0.65rem;">
+                    <p style="font-size: var(--font-size-xs); font-weight: 700; color: var(--color-gray-700);">Fresas Frescas 500g</p>
+                    <div style="display:flex; align-items:center; justify-content:space-between; margin-top:0.5rem;">
+                      <span style="font-weight:800; color: var(--color-primary); font-size:var(--font-size-sm);">Q20.00</span>
+                      <button style="background:var(--color-primary); color:#fff; border:none; border-radius: var(--radius-full); padding:0.25rem 0.65rem; font-size:0.65rem; font-weight:700; cursor:pointer;"
+                        data-add-cart data-product-id="f005" data-product-name="Fresas Frescas 500g" data-product-price="20.00" data-product-image="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="border: 1.5px solid var(--color-gray-200); border-radius: var(--radius-lg); overflow: hidden; transition: all var(--transition-base);"
+                     onmouseover="this.style.borderColor='var(--color-primary)'"
+                     onmouseout="this.style.borderColor='var(--color-gray-200)'">
+                  <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=300&q=80&fit=crop" alt="Agua" style="width:100%; height:90px; object-fit:cover;">
+                  <div style="padding: 0.65rem;">
+                    <p style="font-size: var(--font-size-xs); font-weight: 700; color: var(--color-gray-700);">Agua Pura 1.5L</p>
+                    <div style="display:flex; align-items:center; justify-content:space-between; margin-top:0.5rem;">
+                      <span style="font-weight:800; color: var(--color-primary); font-size:var(--font-size-sm);">Q8.00</span>
+                      <button style="background:var(--color-primary); color:#fff; border:none; border-radius: var(--radius-full); padding:0.25rem 0.65rem; font-size:0.65rem; font-weight:700; cursor:pointer;"
+                        data-add-cart data-product-id="b002" data-product-name="Agua Pura Cristal 1.5L" data-product-price="8.00" data-product-image="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="border: 1.5px solid var(--color-gray-200); border-radius: var(--radius-lg); overflow: hidden; transition: all var(--transition-base);"
+                     onmouseover="this.style.borderColor='var(--color-primary)'"
+                     onmouseout="this.style.borderColor='var(--color-gray-200)'">
+                  <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=300&q=80&fit=crop" alt="Chocolates" style="width:100%; height:90px; object-fit:cover;">
+                  <div style="padding: 0.65rem;">
+                    <p style="font-size: var(--font-size-xs); font-weight: 700; color: var(--color-gray-700);">Chocolates Surtidos</p>
+                    <div style="display:flex; align-items:center; justify-content:space-between; margin-top:0.5rem;">
+                      <span style="font-weight:800; color: var(--color-primary); font-size:var(--font-size-sm);">Q35.00</span>
+                      <button style="background:var(--color-primary); color:#fff; border:none; border-radius: var(--radius-full); padding:0.25rem 0.65rem; font-size:0.65rem; font-weight:700; cursor:pointer;"
+                        data-add-cart data-product-id="p007" data-product-name="Chocolates Surtidos" data-product-price="35.00" data-product-image="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div><!-- /cart-main -->
+
+          <!-- ================================================
+               PANEL DERECHO — RESUMEN
+               ================================================ -->
+          <div class="cart-sidebar" id="cart-summary">
+
+            <!-- Resumen del pedido -->
+            <div class="order-summary">
+              <div class="order-summary__header">
+                <h3>📋 Resumen del pedido</h3>
+              </div>
+              <div class="order-summary__body">
+                <div class="summary-line">
+                  <span class="summary-line__label"><span class="icon">📦</span> Subtotal</span>
+                  <span class="summary-line__value" id="sum-subtotal">Q0.00</span>
+                </div>
+                <div class="summary-line summary-line--discount">
+                  <span class="summary-line__label"><span class="icon">🏷️</span> Descuento (5%)</span>
+                  <span class="summary-line__value" id="sum-descuento">−Q0.00</span>
+                </div>
+                <div class="summary-line summary-line--shipping">
+                  <span class="summary-line__label"><span class="icon">🚚</span> Envío</span>
+                  <span class="summary-line__value" id="sum-envio">Q25.00</span>
+                </div>
+                <div class="summary-line">
+                  <span class="summary-line__label"><span class="icon">📊</span> IVA (12%)</span>
+                  <span class="summary-line__value" id="sum-impuestos">Q0.00</span>
+                </div>
+                <div class="summary-line summary-line--total">
+                  <span class="summary-line__label">Total</span>
+                  <span class="summary-line__value" id="sum-total">Q0.00</span>
+                </div>
+              </div>
+              <div class="order-summary__checkout">
+                <button class="checkout-btn" onclick="showToast('✅ ¡Pedido realizado con éxito! Gracias por tu compra.', 'success')">
+                  💳 Finalizar compra
+                </button>
+                <a href="index.html" class="continue-btn">← Seguir comprando</a>
+              </div>
+              <p class="checkout-secure">🔒 Pago 100% seguro y encriptado</p>
+            </div>
+
+            <!-- Métodos de pago -->
+            <div class="payment-methods">
+              <h4>Métodos de pago aceptados</h4>
+              <div class="payment-icons">
+                <span class="payment-icon">💳 Visa</span>
+                <span class="payment-icon">💳 Mastercard</span>
+                <span class="payment-icon">📱 PayPal</span>
+                <span class="payment-icon">🏦 Transferencia</span>
+                <span class="payment-icon">💵 Efectivo</span>
+              </div>
+            </div>
+
+            <!-- Garantías -->
+            <div class="cart-guarantees">
+              <div class="guarantee-item">
+                <span class="guarantee-icon">✅</span>
+                <span>Productos frescos y de calidad garantizada</span>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">🚚</span>
+                <span>Envío gratis en compras mayores a Q200</span>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">🔄</span>
+                <span>Devoluciones fáciles en 30 días</span>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">🔒</span>
+                <span>Pago 100% seguro y encriptado SSL</span>
+              </div>
+              <div class="guarantee-item">
+                <span class="guarantee-icon">📞</span>
+                <span>Soporte 24/7: +502 2345-6789</span>
+              </div>
+            </div>
+
+          </div><!-- /cart-sidebar -->
+        </div><!-- /cart-layout -->
+      </div><!-- /#cart-main-wrapper -->
+
+    </div>
+  </section>
+
+  <!-- Nota: El carrito se inicializa automáticamente desde localStorage vía script.js -->
+  <script>
+    /* Inicializar estado del carrito al cargar la página */
+    document.addEventListener('DOMContentLoaded', () => {
+      const cart = JSON.parse(localStorage.getItem('freshmart_cart') || '[]');
+      const wrapper  = document.getElementById('cart-main-wrapper');
+      const empty    = document.getElementById('cart-empty');
+      const countEl  = document.getElementById('cart-item-count');
+
+      if (cart.length === 0) {
+        if (wrapper) wrapper.style.display = 'none';
+        if (empty)   empty.style.display   = 'block';
+      } else {
+        if (wrapper) wrapper.style.display = 'block';
+        if (empty)   empty.style.display   = 'none';
+        if (countEl) countEl.textContent   = cart.reduce((s, i) => s + i.qty, 0) + ' artículos';
+      }
+    });
+  </script>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-icon">🛒</div>
+          <h3 class="footer__brand-name">FreshMart</h3>
+          <p class="footer__brand-desc">Tu supermercado de confianza. Productos frescos, precios justos y la mejor experiencia de compra para toda tu familia.</p>
+          <div class="footer__social"><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a><a href="#" class="social-link">🐦</a><a href="#" class="social-link">💬</a></div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Links Rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"   class="footer__link">Inicio</a></li>
+            <li><a href="frutas.html"  class="footer__link">Frutas</a></li>
+            <li><a href="bebidas.html" class="footer__link">Bebidas</a></li>
+            <li><a href="lacteos.html" class="footer__link">Lácteos</a></li>
+            <li><a href="snacks.html"  class="footer__link">Snacks</a></li>
+            <li><a href="carrito.html" class="footer__link">Carrito</a></li>
+            <li><a href="perfil.html"  class="footer__link">Mi Perfil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Información</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Sobre nosotros</a></li>
+            <li><a href="#" class="footer__link">Política de privacidad</a></li>
+            <li><a href="#" class="footer__link">Términos y condiciones</a></li>
+            <li><a href="#" class="footer__link">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📍</span><span>5a Av. 14-55, Zona 10, Guatemala</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📞</span><span>+502 2345-6789</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📧</span><span>info@freshmart.gt</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">🕒</span><span>Lun–Sáb: 7am – 9pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2025 FreshMart. Todos los derechos reservados.</p>
+          <div class="footer__team">
+            <p class="footer__team-title">👨‍🎓 Integrantes del Grupo:</p>
+           <div class="footer__team-member"><span>Jorge Daniel Marroquín Ochoa </span><span class="carnet">Carné: 3190-26-19386</span></div>
+            <div class="footer__team-member"><span>Pilar de los Angeles Rasique Salazar</span><span class="carnet">Carné: 3190-26-26966</span></div>
+            <div class="footer__team-member"><span>Anthony Josimar Barahona Escobar</span><span class="carnet">Carné: 3190-26-25937</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

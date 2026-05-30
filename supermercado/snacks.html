@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — Snacks y botanas: papas fritas, galletas, chocolates, palomitas y nachos al mejor precio.">
+  <title>Snacks — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/categorias.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <nav class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <div class="navbar__logo-icon">🛒</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">FreshMart</span>
+            <span class="navbar__logo-tagline">Fresco cada día</span>
+          </div>
+        </a>
+        <div class="navbar__search">
+          <div class="search-box">
+            <span class="search-box__icon">🔍</span>
+            <input class="search-box__input" type="text" placeholder="Busca productos, marcas y categorías...">
+            <button class="search-box__btn">Buscar</button>
+          </div>
+        </div>
+        <ul class="navbar__menu">
+          <li><a href="index.html"    class="navbar__link">Inicio</a></li>
+          <li><a href="frutas.html"   class="navbar__link">🍎 Frutas</a></li>
+          <li><a href="bebidas.html"  class="navbar__link">🥤 Bebidas</a></li>
+          <li><a href="lacteos.html"  class="navbar__link">🥛 Lácteos</a></li>
+          <li><a href="snacks.html"   class="navbar__link active">🍿 Snacks</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="carrito.html" class="nav-icon-btn">🛒<span class="badge-count">0</span></a>
+          <a href="perfil.html"  class="nav-icon-btn">👤</a>
+          <button class="navbar__hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="navbar-offset"></div>
+
+  <!-- BANNER -->
+  <section class="cat-hero">
+    <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=1400&q=80&fit=crop" alt="Snacks" class="cat-hero__bg" loading="eager">
+    <div class="cat-hero__overlay" style="background: linear-gradient(135deg, rgba(60,15,5,0.9) 0%, rgba(180,60,10,0.65) 100%);"></div>
+    <div class="container">
+      <div class="cat-hero__content">
+        <nav class="cat-hero__breadcrumb"><a href="index.html">Inicio</a><span>›</span><span>Snacks</span></nav>
+        <span class="cat-hero__icon">🍿</span>
+        <h1 class="cat-hero__title">Snacks & Botanas</h1>
+        <p class="cat-hero__subtitle">Los sabores más irresistibles en un solo lugar. Papas fritas, galletas, chocolates, palomitas, nachos y mucho más para cada antojo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLBAR -->
+  <div class="cat-toolbar">
+    <div class="container">
+      <div class="cat-toolbar__inner">
+        <p class="cat-toolbar__info">Mostrando <strong>6 productos</strong> en Snacks</p>
+        <div class="cat-toolbar__filters">
+          <button class="filter-btn active">Todos</button>
+          <button class="filter-btn">Papas</button>
+          <button class="filter-btn">Galletas</button>
+          <button class="filter-btn">Chocolates</button>
+          <button class="filter-btn">Palomitas</button>
+        </div>
+        <div class="cat-toolbar__sort">
+          <span class="sort-label">Ordenar por:</span>
+          <select class="sort-select">
+            <option>Relevancia</option>
+            <option>Precio: menor a mayor</option>
+            <option>Precio: mayor a menor</option>
+            <option>Más vendidos</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTOS -->
+  <section class="cat-products">
+    <div class="container">
+      <div class="cat-products__grid">
+
+        <!-- Papas Fritas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=500&q=80&fit=crop" alt="Papas Fritas" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--popular">Popular</span><span class="badge badge--offer">-22%</span></div>
+            <div class="cat-product-card__quick-actions"><button class="quick-action-btn">🤍</button><button class="quick-action-btn">👁</button></div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Papas</span>
+            <h3 class="cat-product-card__name">Papas Fritas Lay's Clásicas 200g</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(389 reseñas)</span></div>
+            <p class="cat-product-card__desc">Las icónicas papas fritas Lay's originales, crujientes y perfectamente saladas. Bolsa familiar de 200g. El snack más popular para ver películas, reuniones o simplemente disfrutar en cualquier momento.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices"><span class="cat-product-card__price-current">Q14.00</span><span class="cat-product-card__price-old">Q18.00</span></div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="s001" data-product-name="Papas Fritas Lay's 200g" data-product-price="14.00" data-product-image="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Galletas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=80&fit=crop" alt="Galletas" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--new">Nuevo</span></div>
+            <div class="cat-product-card__quick-actions"><button class="quick-action-btn">🤍</button><button class="quick-action-btn">👁</button></div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Galletas</span>
+            <h3 class="cat-product-card__name">Galletas Chips Ahoy! 368g</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(256 reseñas)</span></div>
+            <p class="cat-product-card__desc">Las famosas galletas Chips Ahoy! con chips de chocolate real en cada mordida. Empaque familiar de 368g con múltiples porciones. Crujientes, dulces y con el sabor auténtico que todos adoran.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices"><span class="cat-product-card__price-current">Q32.00</span><span class="cat-product-card__price-old">Q38.00</span></div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="s002" data-product-name="Galletas Chips Ahoy! 368g" data-product-price="32.00" data-product-image="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chocolates -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=500&q=80&fit=crop" alt="Chocolates" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--offer">-22%</span></div>
+            <div class="cat-product-card__quick-actions"><button class="quick-action-btn">🤍</button><button class="quick-action-btn">👁</button></div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Chocolates</span>
+            <h3 class="cat-product-card__name">Caja Chocolates Ferrero Rocher 24u</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(312 reseñas)</span></div>
+            <p class="cat-product-card__desc">Caja elegante con 24 bombones Ferrero Rocher, el regalo perfecto para cualquier ocasión especial. Chocolate fino con avellana entera en el centro, envueltos en papel dorado. Calidad premium irresistible.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices"><span class="cat-product-card__price-current">Q125.00</span><span class="cat-product-card__price-old">Q160.00</span></div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="s003" data-product-name="Ferrero Rocher 24u" data-product-price="125.00" data-product-image="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Palomitas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?w=500&q=80&fit=crop" alt="Palomitas" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--popular">Popular</span></div>
+            <div class="cat-product-card__quick-actions"><button class="quick-action-btn">🤍</button><button class="quick-action-btn">👁</button></div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Palomitas</span>
+            <h3 class="cat-product-card__name">Palomitas Pop Secret Mantequilla</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(178 reseñas)</span></div>
+            <p class="cat-product-card__desc">Pack de 3 bolsas para microondas Pop Secret sabor mantequilla. En solo 3 minutos tendrás palomitas esponjosas, calientes y deliciosas. El acompañante perfecto para películas en casa con toda la familia.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices"><span class="cat-product-card__price-current">Q24.00</span><span class="cat-product-card__price-old">Q30.00</span></div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="s004" data-product-name="Palomitas Pop Secret (pack 3)" data-product-price="24.00" data-product-image="https://images.unsplash.com/photo-1585647347483-22b66260dfff?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Nachos -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1559561853-08451507cbe7?w=500&q=80&fit=crop" alt="Nachos" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--offer">-20%</span><span class="badge badge--popular">Popular</span></div>
+            <div class="cat-product-card__quick-actions"><button class="quick-action-btn">🤍</button><button class="quick-action-btn">👁</button></div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Nachos</span>
+            <h3 class="cat-product-card__name">Nachos Doritos Picosos 170g</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(267 reseñas)</span></div>
+            <p class="cat-product-card__desc">Los famosos nachos Doritos en su versión picosa, crujientes triángulos de maíz sazonados con especias intensas. Bolsa de 170g. Perfectos solos o con salsas, guacamole y queso fundido.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices"><span class="cat-product-card__price-current">Q16.00</span><span class="cat-product-card__price-old">Q20.00</span></div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="s005" data-product-name="Nachos Doritos Picosos 170g" data-product-price="16.00" data-product-image="https://images.unsplash.com/photo-1559561853-08451507cbe7?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pretzels -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=500&q=80&fit=crop" alt="Pretzels" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--new">Nuevo</span></div>
+            <div class="cat-product-card__quick-actions"><button class="quick-action-btn">🤍</button><button class="quick-action-btn">👁</button></div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Galletas / Pretzels</span>
+            <h3 class="cat-product-card__name">Pretzels Snyder's Original 340g</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(134 reseñas)</span></div>
+            <p class="cat-product-card__desc">Pretzels Snyder's originales, crujientes y levemente salados. Bolsa familiar de 340g. Snack clásico americano horneado, bajo en grasa. Deliciosos solos, con mantequilla de maní o sumergidos en chocolate.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices"><span class="cat-product-card__price-current">Q42.00</span><span class="cat-product-card__price-old">Q50.00</span></div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="s006" data-product-name="Pretzels Snyder's 340g" data-product-price="42.00" data-product-image="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cat-cta">
+    <div class="container">
+      <div class="cat-cta__box">
+        <h2 class="cat-cta__title">¡El antojo perfecto te espera!</h2>
+        <p class="cat-cta__desc">Lleva tus snacks favoritos o sigue explorando más categorías</p>
+        <div class="cat-cta__actions">
+          <a href="carrito.html" class="btn btn--primary btn--lg">🛒 Ver carrito</a>
+          <a href="index.html"   class="btn btn--outline btn--lg">← Seguir comprando</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-icon">🛒</div>
+          <h3 class="footer__brand-name">FreshMart</h3>
+          <p class="footer__brand-desc">Tu supermercado de confianza. Productos frescos, precios justos y la mejor experiencia de compra para toda tu familia.</p>
+          <div class="footer__social"><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a><a href="#" class="social-link">🐦</a><a href="#" class="social-link">💬</a></div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Links Rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"   class="footer__link">Inicio</a></li>
+            <li><a href="frutas.html"  class="footer__link">Frutas</a></li>
+            <li><a href="bebidas.html" class="footer__link">Bebidas</a></li>
+            <li><a href="lacteos.html" class="footer__link">Lácteos</a></li>
+            <li><a href="snacks.html"  class="footer__link">Snacks</a></li>
+            <li><a href="carrito.html" class="footer__link">Carrito</a></li>
+            <li><a href="perfil.html"  class="footer__link">Mi Perfil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Información</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Sobre nosotros</a></li>
+            <li><a href="#" class="footer__link">Política de privacidad</a></li>
+            <li><a href="#" class="footer__link">Términos y condiciones</a></li>
+            <li><a href="#" class="footer__link">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📍</span><span>5a Av. 14-55, Zona 10, Guatemala</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📞</span><span>+502 2345-6789</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📧</span><span>info@freshmart.gt</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">🕒</span><span>Lun–Sáb: 7am – 9pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2025 FreshMart. Todos los derechos reservados.</p>
+          <div class="footer__team">
+            <p class="footer__team-title">👨‍🎓 Integrantes del Grupo:</p>
+            <div class="footer__team-member"><span>Jorge Daniel Marroquín Ochoa </span><span class="carnet">Carné: 3190-26-19386</span></div>
+            <div class="footer__team-member"><span>Pilar de los Angeles Rasique Salazar</span><span class="carnet">Carné: 3190-26-26966</span></div>
+            <div class="footer__team-member"><span>Anthony Josimar Barahona Escobar</span><span class="carnet">Carné: 3190-26-25937</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

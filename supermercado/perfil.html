@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — Mi perfil de usuario. Gestiona tu información personal, historial de compras y productos favoritos.">
+  <title>Mi Perfil — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <nav class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <div class="navbar__logo-icon">🛒</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">FreshMart</span>
+            <span class="navbar__logo-tagline">Fresco cada día</span>
+          </div>
+        </a>
+        <div class="navbar__search">
+          <div class="search-box">
+            <span class="search-box__icon">🔍</span>
+            <input class="search-box__input" type="text" placeholder="Busca productos, marcas y categorías...">
+            <button class="search-box__btn">Buscar</button>
+          </div>
+        </div>
+        <ul class="navbar__menu">
+          <li><a href="index.html"    class="navbar__link">Inicio</a></li>
+          <li><a href="frutas.html"   class="navbar__link">🍎 Frutas</a></li>
+          <li><a href="bebidas.html"  class="navbar__link">🥤 Bebidas</a></li>
+          <li><a href="lacteos.html"  class="navbar__link">🥛 Lácteos</a></li>
+          <li><a href="snacks.html"   class="navbar__link">🍿 Snacks</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="carrito.html" class="nav-icon-btn">🛒<span class="badge-count">0</span></a>
+          <a href="perfil.html"  class="nav-icon-btn" title="Mi perfil" style="color: var(--color-primary);">👤</a>
+          <button class="navbar__hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="navbar-offset"></div>
+
+  <section class="profile-hero">
+    <div class="container">
+      <div class="profile-hero__inner">
+
+        <!-- Avatar -->
+        <div class="profile-avatar-wrapper">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO8Hv9Fp7-rzyHEPlJ4RINUDOHbfd1rUfwHg&s"
+            alt="Foto de perfil"
+            class="profile-avatar"
+          >
+          <span class="profile-avatar-status" title="En línea"></span>
+          <button class="profile-avatar-edit" title="Editar foto de perfil" onclick="showToast('📸 Función de subir foto disponible próximamente', 'info')">
+            ✏️
+          </button>
+        </div>
+
+        <div class="profile-hero__info">
+          <span class="profile-hero__badge">⭐ Cliente VIP Gold</span>
+          <h1 class="profile-hero__name">Jorge Daniel Marroquín Ochoa</h1>
+          <p class="profile-hero__email">
+            <span>📧</span>
+            jorgedanielm8a@gmail.com
+          </p>
+          <div class="profile-hero__meta">
+            <span class="profile-hero__meta-item">
+              <span class="icon">📅</span>
+              Miembro desde Enero 2022
+            </span>
+            <span class="profile-hero__meta-item">
+              <span class="icon">📍</span>
+              Zona 15, Ciudad de Guatemala
+            </span>
+            <span class="profile-hero__meta-item">
+              <span class="icon">✅</span>
+              Cuenta verificada
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="profile-tabs">
+        <button class="profile-tab active" onclick="switchTab(this, 'tab-info')">👤 Información Personal</button>
+        <button class="profile-tab" onclick="switchTab(this, 'tab-orders')">📦 Mis Pedidos</button>
+        <button class="profile-tab" onclick="switchTab(this, 'tab-favorites')">❤️ Favoritos</button>
+        <button class="profile-tab" onclick="switchTab(this, 'tab-address')">📍 Direcciones</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="profile-body">
+    <div class="container">
+      <div class="profile-layout">
+
+        <aside class="profile-sidebar">
+
+          <!-- Estadísticas -->
+          <div class="profile-stats-card">
+            <div class="profile-stats-card__header">📊 Estadísticas de tu cuenta</div>
+            <div class="profile-stats-grid">
+              <div class="profile-stat-item">
+                <span class="profile-stat-icon">🛒</span>
+                <span class="profile-stat-value" data-counter data-target="47" data-suffix="">47</span>
+                <span class="profile-stat-label">Compras realizadas</span>
+              </div>
+              <div class="profile-stat-item">
+                <span class="profile-stat-icon">❤️</span>
+                <span class="profile-stat-value" data-counter data-target="23" data-suffix="">23</span>
+                <span class="profile-stat-label">Favoritos guardados</span>
+              </div>
+              <div class="profile-stat-item">
+                <span class="profile-stat-icon">📦</span>
+                <span class="profile-stat-value" data-counter data-target="12" data-suffix="">12</span>
+                <span class="profile-stat-label">Pedidos activos</span>
+              </div>
+              <div class="profile-stat-item">
+                <span class="profile-stat-icon">⭐</span>
+                <span class="profile-stat-value" data-counter data-target="8" data-suffix="">8</span>
+                <span class="profile-stat-label">Reseñas escritas</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Información rápida -->
+          <div class="profile-quick-info">
+            <h4>Información rápida</h4>
+            <div class="quick-info-item">
+              <div class="quick-info-icon">👤</div>
+              <div class="quick-info-content">
+                <span class="quick-info-label">Nombre completo</span>
+                <span class="quick-info-value">Jorge Daniel Marroquin Ochoa</span>
+              </div>
+            </div>
+            <div class="quick-info-item">
+              <div class="quick-info-icon">📞</div>
+              <div class="quick-info-content">
+                <span class="quick-info-label">Teléfono</span>
+                <span class="quick-info-value">+502 5678-9012</span>
+              </div>
+            </div>
+            <div class="quick-info-item">
+              <div class="quick-info-icon">📅</div>
+              <div class="quick-info-content">
+                <span class="quick-info-label">Fecha de nacimiento</span>
+                <span class="quick-info-value">21 de Julio de 2007</span>
+              </div>
+            </div>
+            <div class="quick-info-item">
+              <div class="quick-info-icon">🚚</div>
+              <div class="quick-info-content">
+                <span class="quick-info-label">Último pedido</span>
+                <span class="quick-info-value">Hace 3 días</span>
+              </div>
+            </div>
+            <div class="quick-info-item">
+              <div class="quick-info-icon">💳</div>
+              <div class="quick-info-content">
+                <span class="quick-info-label">Gasto total</span>
+                <span class="quick-info-value" style="color: var(--color-primary);">Q3,450.00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nivel de cliente -->
+          <div class="profile-level">
+            <h4>Mi nivel de cliente</h4>
+            <div class="level-badge">
+              <span class="level-badge__icon">🏆</span>
+              <div>
+                <span class="level-badge__name">Gold Member</span>
+                <span class="level-badge__desc">Beneficios exclusivos activos</span>
+              </div>
+            </div>
+            <div class="level-progress-label">
+              <span>Progreso al nivel Platinum</span>
+              <span>68%</span>
+            </div>
+            <div class="level-progress-bar">
+              <div class="level-progress-fill"></div>
+            </div>
+            <p style="font-size: var(--font-size-xs); color: var(--color-gray-400); margin-top: 0.5rem;">
+              Te faltan Q1,550 en compras para subir de nivel
+            </p>
+          </div>
+
+        </aside>
+
+        <main class="profile-main">
+
+          <!-- TAB: Información Personal -->
+          <div id="tab-info" class="profile-tab-content">
+
+            <!-- Datos personales -->
+            <div class="profile-card">
+              <div class="profile-card__header">
+                <h2 class="profile-card__title">
+                  <span class="icon">👤</span>
+                  Datos Personales
+                </h2>
+                <button class="profile-card__edit-btn" onclick="showToast('✅ Información guardada correctamente', 'success')">
+                  💾 Guardar cambios
+                </button>
+              </div>
+              <div class="profile-card__body">
+                <form class="profile-form" onsubmit="event.preventDefault(); showToast('✅ Perfil actualizado exitosamente', 'success');">
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">👤</span> Nombre</label>
+                    <input class="form-input" type="text" value="Jorge Daniel">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">👤</span> Apellido</label>
+                    <input class="form-input" type="text" value="Marroquín Ochoa">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">📧</span> Correo Electrónico</label>
+                    <input class="form-input" type="email" value="jorgedanielm8a@gmail.com">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">📞</span> Teléfono</label>
+                    <input class="form-input" type="tel" value="+502 5678-9012">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">📅</span> Fecha de Nacimiento</label>
+                    <input class="form-input" type="date" value="21/07/2007">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">⚧</span> Género</label>
+                    <select class="form-input" style="cursor: pointer;">
+                      <option selected>Masculino</option>
+                      <option>Femenino</option>
+                      <option>Prefiero no indicar</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label class="form-label"><span class="label-icon">📍</span> Dirección Principal</label>
+                    <input class="form-input" type="text" value="15 Calle 10-55, Zona 15, Vista Hermosa III">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">🏙️</span> Ciudad</label>
+                    <input class="form-input" type="text" value="Ciudad de Guatemala">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">📮</span> Código Postal</label>
+                    <input class="form-input" type="text" value="01015">
+                  </div>
+
+                  <div class="form-actions">
+                    <button type="button" class="btn btn--outline btn--sm" onclick="showToast('Cambios descartados', 'info')">Cancelar</button>
+                    <button type="submit" class="btn btn--primary btn--sm">💾 Guardar cambios</button>
+                  </div>
+
+                </form>
+              </div>
+            </div>
+
+            <!-- Seguridad -->
+            <div class="profile-card">
+              <div class="profile-card__header">
+                <h2 class="profile-card__title"><span class="icon">🔒</span> Seguridad</h2>
+              </div>
+              <div class="profile-card__body">
+                <div class="profile-form">
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">🔑</span> Contraseña actual</label>
+                    <input class="form-input" type="password" placeholder="••••••••">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">🔑</span> Nueva contraseña</label>
+                    <input class="form-input" type="password" placeholder="••••••••">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label"><span class="label-icon">🔑</span> Confirmar contraseña</label>
+                    <input class="form-input" type="password" placeholder="••••••••">
+                  </div>
+                  <div class="form-actions">
+                    <button class="btn btn--primary btn--sm" onclick="showToast('🔒 Contraseña actualizada correctamente', 'success')">
+                      Actualizar contraseña
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /tab-info -->
+
+
+          <!-- TAB: Mis Pedidos -->
+          <div id="tab-orders" class="profile-tab-content" style="display: none;">
+            <div class="profile-card">
+              <div class="profile-card__header">
+                <h2 class="profile-card__title"><span class="icon">📦</span> Historial de Pedidos</h2>
+                <span style="font-size: var(--font-size-xs); color: var(--color-gray-400);">47 pedidos en total</span>
+              </div>
+              <div class="profile-card__body">
+                <div class="orders-list">
+
+                  <div class="order-item">
+                    <div class="order-item__header">
+                      <span class="order-id">#FM-2025-0312</span>
+                      <span class="order-date">📅 22 de Mayo, 2025</span>
+                      <span class="order-status order-status--delivered">✅ Entregado</span>
+                    </div>
+                    <div class="order-item__body">
+                      <div style="display:flex; gap: 0.5rem; align-items: center;">
+                        <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=80&q=80&fit=crop" class="order-product-img" alt="Manzanas" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                        <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=80&q=80&fit=crop" class="order-product-img" alt="Coca Cola" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=80&q=80&fit=crop" class="order-product-img" alt="Leche" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                      </div>
+                      <span class="order-summary-text">3 productos • Envío estándar</span>
+                      <span class="order-total-text">Q125.50</span>
+                    </div>
+                  </div>
+
+                  <div class="order-item">
+                    <div class="order-item__header">
+                      <span class="order-id">#FM-2025-0298</span>
+                      <span class="order-date">📅 18 de Mayo, 2025</span>
+                      <span class="order-status order-status--shipped">🚚 En camino</span>
+                    </div>
+                    <div class="order-item__body">
+                      <div style="display:flex; gap: 0.5rem; align-items: center;">
+                        <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=80&q=80&fit=crop" alt="Papas" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                        <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=80&q=80&fit=crop" alt="Chocolates" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                      </div>
+                      <span class="order-summary-text">2 productos • Envío express</span>
+                      <span class="order-total-text">Q78.00</span>
+                    </div>
+                  </div>
+
+                  <div class="order-item">
+                    <div class="order-item__header">
+                      <span class="order-id">#FM-2025-0281</span>
+                      <span class="order-date">📅 10 de Mayo, 2025</span>
+                      <span class="order-status order-status--processing">⚙️ Procesando</span>
+                    </div>
+                    <div class="order-item__body">
+                      <div style="display:flex; gap: 0.5rem; align-items: center;">
+                        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=80&q=80&fit=crop" alt="Bananos" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                        <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=80&q=80&fit=crop" alt="Uvas" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=80&q=80&fit=crop" alt="Fresas" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                      </div>
+                      <span class="order-summary-text">5 productos • Envío gratis</span>
+                      <span class="order-total-text">Q214.00</span>
+                    </div>
+                  </div>
+
+                  <div class="order-item">
+                    <div class="order-item__header">
+                      <span class="order-id">#FM-2025-0255</span>
+                      <span class="order-date">📅 2 de Mayo, 2025</span>
+                      <span class="order-status order-status--delivered">✅ Entregado</span>
+                    </div>
+                    <div class="order-item__body">
+                      <div style="display:flex; gap: 0.5rem; align-items: center;">
+                        <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=80&q=80&fit=crop" alt="Queso" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=80&q=80&fit=crop" alt="Café" style="width:46px;height:46px;border-radius:var(--radius-md);object-fit:cover;border:2px solid var(--color-white);box-shadow:var(--shadow-sm);">
+                      </div>
+                      <span class="order-summary-text">4 productos • Envío estándar</span>
+                      <span class="order-total-text">Q189.00</span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div><!-- /tab-orders -->
+
+
+          <!-- TAB: Favoritos -->
+          <div id="tab-favorites" class="profile-tab-content" style="display: none;">
+            <div class="profile-card">
+              <div class="profile-card__header">
+                <h2 class="profile-card__title"><span class="icon">❤️</span> Productos Favoritos</h2>
+                <span style="font-size: var(--font-size-xs); color: var(--color-gray-400);">23 favoritos guardados</span>
+              </div>
+              <div class="profile-card__body">
+                <div class="favorites-grid">
+
+                  <div class="favorite-item">
+                    <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=300&q=80&fit=crop" alt="Manzanas" class="favorite-item__img" loading="lazy">
+                    <div class="favorite-item__body">
+                      <p class="favorite-item__name">Manzanas Rojas</p>
+                      <p class="favorite-item__price">Q5.00</p>
+                      <button class="btn btn--primary btn--sm" style="margin-top:0.5rem; width:100%;"
+                        data-add-cart data-product-id="f001" data-product-name="Manzanas Rojas Premium" data-product-price="5.00" data-product-image="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="favorite-item">
+                    <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=300&q=80&fit=crop" alt="Coca-Cola" class="favorite-item__img" loading="lazy">
+                    <div class="favorite-item__body">
+                      <p class="favorite-item__name">Coca-Cola 2.5L</p>
+                      <p class="favorite-item__price">Q18.50</p>
+                      <button class="btn btn--primary btn--sm" style="margin-top:0.5rem; width:100%;"
+                        data-add-cart data-product-id="b001" data-product-name="Coca-Cola Clásica 2.5L" data-product-price="18.50" data-product-image="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="favorite-item">
+                    <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=300&q=80&fit=crop" alt="Queso" class="favorite-item__img" loading="lazy">
+                    <div class="favorite-item__body">
+                      <p class="favorite-item__name">Queso Fresco</p>
+                      <p class="favorite-item__price">Q22.00</p>
+                      <button class="btn btn--primary btn--sm" style="margin-top:0.5rem; width:100%;"
+                        data-add-cart data-product-id="l003" data-product-name="Queso Fresco Artesanal 250g" data-product-price="22.00" data-product-image="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="favorite-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300&q=80&fit=crop" alt="Café" class="favorite-item__img" loading="lazy">
+                    <div class="favorite-item__body">
+                      <p class="favorite-item__name">Café Guatemalteco</p>
+                      <p class="favorite-item__price">Q45.00</p>
+                      <button class="btn btn--primary btn--sm" style="margin-top:0.5rem; width:100%;"
+                        data-add-cart data-product-id="b004" data-product-name="Café Guatemalteco 250g" data-product-price="45.00" data-product-image="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="favorite-item">
+                    <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=300&q=80&fit=crop" alt="Chocolates" class="favorite-item__img" loading="lazy">
+                    <div class="favorite-item__body">
+                      <p class="favorite-item__name">Chocolates</p>
+                      <p class="favorite-item__price">Q35.00</p>
+                      <button class="btn btn--primary btn--sm" style="margin-top:0.5rem; width:100%;"
+                        data-add-cart data-product-id="p007" data-product-name="Chocolates Surtidos" data-product-price="35.00" data-product-image="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="favorite-item">
+                    <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=300&q=80&fit=crop" alt="Papas" class="favorite-item__img" loading="lazy">
+                    <div class="favorite-item__body">
+                      <p class="favorite-item__name">Papas Fritas</p>
+                      <p class="favorite-item__price">Q14.00</p>
+                      <button class="btn btn--primary btn--sm" style="margin-top:0.5rem; width:100%;"
+                        data-add-cart data-product-id="s001" data-product-name="Papas Fritas Lay's 200g" data-product-price="14.00" data-product-image="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&q=80">
+                        + Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div><!-- /tab-favorites -->
+
+
+          <!-- TAB: Direcciones -->
+          <div id="tab-address" class="profile-tab-content" style="display: none;">
+            <div class="profile-card">
+              <div class="profile-card__header">
+                <h2 class="profile-card__title"><span class="icon">📍</span> Mis Direcciones</h2>
+                <button class="profile-card__edit-btn" onclick="showToast('➕ Formulario para agregar dirección', 'info')">
+                  + Agregar nueva
+                </button>
+              </div>
+              <div class="profile-card__body">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg);">
+
+                  <div style="border: 2px solid var(--color-primary); border-radius: var(--radius-xl); padding: var(--spacing-xl); position: relative;">
+                    <span style="position:absolute; top:12px; right:12px; background:var(--color-primary); color:#fff; font-size:0.65rem; font-weight:700; padding:0.2rem 0.6rem; border-radius: var(--radius-full);">PRINCIPAL</span>
+                    <p style="font-size:var(--font-size-sm); font-weight:700; color:var(--color-gray-800); margin-bottom:0.4rem;">🏠 Casa</p>
+                    <p style="font-size:var(--font-size-sm); color:var(--color-gray-600); line-height:1.6;">15 Calle 10-55, Zona 15<br>Vista Hermosa III<br>Ciudad de Guatemala<br>CP 01015</p>
+                    <div style="display:flex; gap:0.5rem; margin-top:var(--spacing-md);">
+                      <button class="btn btn--outline btn--sm" onclick="showToast('✏️ Editar dirección', 'info')">Editar</button>
+                    </div>
+                  </div>
+
+                  <div style="border: 1.5px solid var(--color-gray-200); border-radius: var(--radius-xl); padding: var(--spacing-xl);">
+                    <p style="font-size:var(--font-size-sm); font-weight:700; color:var(--color-gray-800); margin-bottom:0.4rem;">🏢 Trabajo</p>
+                    <p style="font-size:var(--font-size-sm); color:var(--color-gray-600); line-height:1.6;">6a Avenida 20-25, Zona 10<br>Torre Empresarial, Of. 504<br>Ciudad de Guatemala<br>CP 01010</p>
+                    <div style="display:flex; gap:0.5rem; margin-top:var(--spacing-md);">
+                      <button class="btn btn--outline btn--sm" onclick="showToast('✏️ Editar dirección', 'info')">Editar</button>
+                      <button class="btn btn--sm" style="background:var(--color-primary);color:#fff;border-radius:var(--radius-full);padding:0.4rem 1rem;font-size:var(--font-size-xs);font-weight:600;" onclick="showToast('✅ Dirección establecida como principal', 'success')">Hacer principal</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div><!-- /tab-address -->
+
+        </main>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-icon">🛒</div>
+          <h3 class="footer__brand-name">FreshMart</h3>
+          <p class="footer__brand-desc">Tu supermercado de confianza. Productos frescos, precios justos y la mejor experiencia de compra para toda tu familia.</p>
+          <div class="footer__social"><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a><a href="#" class="social-link">🐦</a><a href="#" class="social-link">💬</a></div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Links Rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"   class="footer__link">Inicio</a></li>
+            <li><a href="frutas.html"  class="footer__link">Frutas</a></li>
+            <li><a href="bebidas.html" class="footer__link">Bebidas</a></li>
+            <li><a href="lacteos.html" class="footer__link">Lácteos</a></li>
+            <li><a href="snacks.html"  class="footer__link">Snacks</a></li>
+            <li><a href="carrito.html" class="footer__link">Carrito</a></li>
+            <li><a href="perfil.html"  class="footer__link">Mi Perfil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Información</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Sobre nosotros</a></li>
+            <li><a href="#" class="footer__link">Política de privacidad</a></li>
+            <li><a href="#" class="footer__link">Términos y condiciones</a></li>
+            <li><a href="#" class="footer__link">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📍</span><span>5a Av. 14-55, Zona 10, Guatemala</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📞</span><span>+502 2345-6789</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📧</span><span>info@freshmart.gt</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">🕒</span><span>Lun–Sáb: 7am – 9pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2025 FreshMart. Todos los derechos reservados.</p>
+          <div class="footer__team">
+            <p class="footer__team-title">👨‍🎓 Integrantes del Grupo:</p>
+            <div class="footer__team-member"><span>Nombre Integrante 1</span><span class="carnet">Carné: 2024-0001</span></div>
+            <div class="footer__team-member"><span>Nombre Integrante 2</span><span class="carnet">Carné: 2024-0002</span></div>
+            <div class="footer__team-member"><span>Nombre Integrante 3</span><span class="carnet">Carné: 2024-0003</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript del perfil (tabs + script principal) -->
+  <script>
+    /**
+     * Manejador de tabs del perfil
+     */
+    function switchTab(clickedTab, targetId) {
+      /* Desactivar todos los tabs */
+      document.querySelectorAll('.profile-tab').forEach(t => t.classList.remove('active'));
+      /* Ocultar todos los contenidos */
+      document.querySelectorAll('.profile-tab-content').forEach(c => c.style.display = 'none');
+      /* Activar el tab clicado */
+      clickedTab.classList.add('active');
+      /* Mostrar el contenido correspondiente */
+      document.getElementById(targetId).style.display = 'block';
+    }
+  </script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

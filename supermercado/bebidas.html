@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — Bebidas refrescantes al mejor precio. Coca-Cola, agua, jugos, café, tés y mucho más.">
+  <title>Bebidas — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/categorias.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <nav class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <div class="navbar__logo-icon">🛒</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">FreshMart</span>
+            <span class="navbar__logo-tagline">Fresco cada día</span>
+          </div>
+        </a>
+        <div class="navbar__search">
+          <div class="search-box">
+            <span class="search-box__icon">🔍</span>
+            <input class="search-box__input" type="text" placeholder="Busca productos, marcas y categorías...">
+            <button class="search-box__btn">Buscar</button>
+          </div>
+        </div>
+        <ul class="navbar__menu">
+          <li><a href="index.html"    class="navbar__link">Inicio</a></li>
+          <li><a href="frutas.html"   class="navbar__link">🍎 Frutas</a></li>
+          <li><a href="bebidas.html"  class="navbar__link active">🥤 Bebidas</a></li>
+          <li><a href="lacteos.html"  class="navbar__link">🥛 Lácteos</a></li>
+          <li><a href="snacks.html"   class="navbar__link">🍿 Snacks</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="carrito.html" class="nav-icon-btn">🛒<span class="badge-count">0</span></a>
+          <a href="perfil.html"  class="nav-icon-btn">👤</a>
+          <button class="navbar__hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="navbar-offset"></div>
+
+  <!-- BANNER -->
+  <section class="cat-hero">
+    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1400&q=80&fit=crop" alt="Bebidas" class="cat-hero__bg" loading="eager">
+    <div class="cat-hero__overlay" style="background: linear-gradient(135deg, rgba(10,20,60,0.9) 0%, rgba(30,80,180,0.65) 100%);"></div>
+    <div class="container">
+      <div class="cat-hero__content">
+        <nav class="cat-hero__breadcrumb"><a href="index.html">Inicio</a><span>›</span><span>Bebidas</span></nav>
+        <span class="cat-hero__icon">🥤</span>
+        <h1 class="cat-hero__title">Bebidas Refrescantes</h1>
+        <p class="cat-hero__subtitle">La mejor selección de bebidas para cada momento del día. Refrescos, jugos, agua pura, café y mucho más a precios increíbles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLBAR -->
+  <div class="cat-toolbar">
+    <div class="container">
+      <div class="cat-toolbar__inner">
+        <p class="cat-toolbar__info">Mostrando <strong>6 productos</strong> en Bebidas</p>
+        <div class="cat-toolbar__filters">
+          <button class="filter-btn active">Todos</button>
+          <button class="filter-btn">Refrescos</button>
+          <button class="filter-btn">Jugos</button>
+          <button class="filter-btn">Café</button>
+          <button class="filter-btn">Agua</button>
+        </div>
+        <div class="cat-toolbar__sort">
+          <span class="sort-label">Ordenar por:</span>
+          <select class="sort-select">
+            <option>Relevancia</option>
+            <option>Precio: menor a mayor</option>
+            <option>Precio: mayor a menor</option>
+            <option>Más vendidos</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTOS -->
+  <section class="cat-products">
+    <div class="container">
+      <div class="cat-products__grid">
+
+        <!-- Coca-Cola -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500&q=80&fit=crop" alt="Coca-Cola" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--popular">Popular</span><span class="badge badge--offer">-23%</span></div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn">🤍</button>
+              <button class="quick-action-btn">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Refresco</span>
+            <h3 class="cat-product-card__name">Coca-Cola Clásica 2.5L</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(245 reseñas)</span></div>
+            <p class="cat-product-card__desc">El refresco más famoso del mundo en presentación familiar de 2.5 litros. Sabor original e inconfundible, perfecta para reuniones, fiestas o simplemente disfrutar bien fría con hielo.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q18.50</span>
+                <span class="cat-product-card__price-old">Q24.00</span>
+              </div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="b001" data-product-name="Coca-Cola Clásica 2.5L" data-product-price="18.50" data-product-image="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Agua Pura -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500&q=80&fit=crop" alt="Agua Pura" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--new">Nuevo</span></div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn">🤍</button>
+              <button class="quick-action-btn">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Agua</span>
+            <h3 class="cat-product-card__name">Agua Pura Cristal 1.5L</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(189 reseñas)</span></div>
+            <p class="cat-product-card__desc">Agua purificada con mineralización controlada, presentación de 1.5 litros. Pura, fresca y libre de impurezas. La mejor opción para hidratarte en cualquier momento del día.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q8.00</span>
+              </div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="b002" data-product-name="Agua Pura Cristal 1.5L" data-product-price="8.00" data-product-image="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Jugo de Naranja -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500&q=80&fit=crop" alt="Jugo de Naranja" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--organic">100% Natural</span></div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn">🤍</button>
+              <button class="quick-action-btn">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Jugo Natural</span>
+            <h3 class="cat-product-card__name">Jugo de Naranja Natural 1L</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(132 reseñas)</span></div>
+            <p class="cat-product-card__desc">Jugo de naranja 100% natural, sin conservantes ni colorantes artificiales. Exprimido fresco con naranjas de la mejor calidad. Rico en vitamina C y antioxidantes naturales.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q22.00</span>
+                <span class="cat-product-card__price-old">Q28.00</span>
+              </div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="b003" data-product-name="Jugo de Naranja Natural 1L" data-product-price="22.00" data-product-image="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Café -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80&fit=crop" alt="Café Premium" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--popular">Popular</span></div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn">🤍</button>
+              <button class="quick-action-btn">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Café</span>
+            <h3 class="cat-product-card__name">Café Guatemalteco Molido 250g</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(198 reseñas)</span></div>
+            <p class="cat-product-card__desc">Café de altura 100% guatemalteco, cultivado en Huehuetenango a más de 1,800 metros sobre el nivel del mar. Tostado medio, aroma intenso, sabor suave con notas a caramelo y nuez.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q45.00</span>
+                <span class="cat-product-card__price-old">Q55.00</span>
+              </div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="b004" data-product-name="Café Guatemalteco 250g" data-product-price="45.00" data-product-image="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Té Frío -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80&fit=crop" alt="Té Frío" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--new">Nuevo</span><span class="badge badge--offer">-15%</span></div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn">🤍</button>
+              <button class="quick-action-btn">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Té</span>
+            <h3 class="cat-product-card__name">Té Frío Durazno 500ml</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐</div><span class="rating-count">(87 reseñas)</span></div>
+            <p class="cat-product-card__desc">Té negro frío con sabor natural a durazno, presentación de 500ml. Bajo en calorías, sin colorantes artificiales. La bebida perfecta y refrescante para los días calurosos.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q12.00</span>
+                <span class="cat-product-card__price-old">Q14.00</span>
+              </div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="b005" data-product-name="Té Frío Durazno 500ml" data-product-price="12.00" data-product-image="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Energizante -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img src="https://images.unsplash.com/photo-1613480123595-c5582aa551b9?w=500&q=80&fit=crop" alt="Bebida Energizante" class="cat-product-card__img" loading="lazy">
+            <div class="cat-product-card__badges"><span class="badge badge--offer">-25%</span></div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn">🤍</button>
+              <button class="quick-action-btn">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Energizante</span>
+            <h3 class="cat-product-card__name">Bebida Energizante Monster 473ml</h3>
+            <div class="cat-product-card__rating"><div class="rating-stars">⭐⭐⭐⭐⭐</div><span class="rating-count">(156 reseñas)</span></div>
+            <p class="cat-product-card__desc">Bebida energizante Monster Energy en presentación de 473ml. Con cafeína, vitaminas del complejo B y taurina. Ideal para deportistas y momentos que requieren energía y concentración extra.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q22.00</span>
+                <span class="cat-product-card__price-old">Q29.00</span>
+              </div>
+              <button class="cat-product-card__add-btn" data-add-cart data-product-id="b006" data-product-name="Bebida Energizante Monster 473ml" data-product-price="22.00" data-product-image="https://images.unsplash.com/photo-1613480123595-c5582aa551b9?w=400&q=80">🛒 Agregar</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cat-cta">
+    <div class="container">
+      <div class="cat-cta__box">
+        <h2 class="cat-cta__title">¿Listo para refrescarte?</h2>
+        <p class="cat-cta__desc">Agrega tus bebidas favoritas al carrito o explora más categorías</p>
+        <div class="cat-cta__actions">
+          <a href="carrito.html" class="btn btn--primary btn--lg">🛒 Ver carrito</a>
+          <a href="index.html"   class="btn btn--outline btn--lg">← Seguir comprando</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-icon">🛒</div>
+          <h3 class="footer__brand-name">FreshMart</h3>
+          <p class="footer__brand-desc">Tu supermercado de confianza. Productos frescos, precios justos y la mejor experiencia de compra para toda tu familia.</p>
+          <div class="footer__social"><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a><a href="#" class="social-link">🐦</a><a href="#" class="social-link">💬</a></div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Links Rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"   class="footer__link">Inicio</a></li>
+            <li><a href="frutas.html"  class="footer__link">Frutas</a></li>
+            <li><a href="bebidas.html" class="footer__link">Bebidas</a></li>
+            <li><a href="lacteos.html" class="footer__link">Lácteos</a></li>
+            <li><a href="snacks.html"  class="footer__link">Snacks</a></li>
+            <li><a href="carrito.html" class="footer__link">Carrito</a></li>
+            <li><a href="perfil.html"  class="footer__link">Mi Perfil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Información</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Sobre nosotros</a></li>
+            <li><a href="#" class="footer__link">Política de privacidad</a></li>
+            <li><a href="#" class="footer__link">Términos y condiciones</a></li>
+            <li><a href="#" class="footer__link">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📍</span><span>5a Av. 14-55, Zona 10, Guatemala</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📞</span><span>+502 2345-6789</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📧</span><span>info@freshmart.gt</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">🕒</span><span>Lun–Sáb: 7am – 9pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2025 FreshMart. Todos los derechos reservados.</p>
+          <div class="footer__team">
+            <p class="footer__team-title">👨‍🎓 Integrantes del Grupo:</p>
+            <div class="footer__team-member"><span>Jorge Daniel Marroquín Ochoa </span><span class="carnet">Carné: 3190-26-19386</span></div>
+            <div class="footer__team-member"><span>Pilar de los Angeles Rasique Salazar</span><span class="carnet">Carné: 3190-26-26966</span></div>
+            <div class="footer__team-member"><span>Anthony Josimar Barahona Escobar</span><span class="carnet">Carné: 3190-26-25937</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

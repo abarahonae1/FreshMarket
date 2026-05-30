@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshMart — Frutas frescas al mejor precio. Manzanas, bananos, uvas, naranjas y más productos directos del campo a tu mesa.">
+  <title>Frutas Frescas — FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/categorias.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <nav class="navbar__inner">
+        <a href="index.html" class="navbar__logo">
+          <div class="navbar__logo-icon">🛒</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">FreshMart</span>
+            <span class="navbar__logo-tagline">Fresco cada día</span>
+          </div>
+        </a>
+        <div class="navbar__search">
+          <div class="search-box">
+            <span class="search-box__icon">🔍</span>
+            <input class="search-box__input" type="text" placeholder="Busca productos, marcas y categorías...">
+            <button class="search-box__btn">Buscar</button>
+          </div>
+        </div>
+        <ul class="navbar__menu">
+          <li><a href="index.html"    class="navbar__link">Inicio</a></li>
+          <li><a href="frutas.html"   class="navbar__link active">🍎 Frutas</a></li>
+          <li><a href="bebidas.html"  class="navbar__link">🥤 Bebidas</a></li>
+          <li><a href="lacteos.html"  class="navbar__link">🥛 Lácteos</a></li>
+          <li><a href="snacks.html"   class="navbar__link">🍿 Snacks</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="carrito.html" class="nav-icon-btn" title="Carrito">🛒<span class="badge-count">0</span></a>
+          <a href="perfil.html"  class="nav-icon-btn" title="Mi perfil">👤</a>
+          <button class="navbar__hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="navbar-offset"></div>
+
+
+  <!-- ============================================================
+       BANNER DE CATEGORÍA
+       ============================================================ -->
+  <section class="cat-hero">
+    <img
+      src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=1400&q=80&fit=crop"
+      alt="Frutas Frescas"
+      class="cat-hero__bg"
+      loading="eager"
+    >
+    <div class="cat-hero__overlay"></div>
+    <div class="container">
+      <div class="cat-hero__content">
+        <nav class="cat-hero__breadcrumb">
+          <a href="index.html">Inicio</a>
+          <span>›</span>
+          <span>Frutas</span>
+        </nav>
+        <span class="cat-hero__icon">🍎</span>
+        <h1 class="cat-hero__title">Frutas Frescas</h1>
+        <p class="cat-hero__subtitle">Del campo directo a tu mesa. La mejor selección de frutas frescas, orgánicas e importadas al mejor precio garantizado.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       BARRA DE FILTROS
+       ============================================================ -->
+  <div class="cat-toolbar">
+    <div class="container">
+      <div class="cat-toolbar__inner">
+        <p class="cat-toolbar__info">Mostrando <strong>6 productos</strong> en Frutas</p>
+        <div class="cat-toolbar__filters">
+          <button class="filter-btn active">Todos</button>
+          <button class="filter-btn">Orgánicos</button>
+          <button class="filter-btn">Ofertas</button>
+          <button class="filter-btn">Importados</button>
+          <button class="filter-btn">Nuevos</button>
+        </div>
+        <div class="cat-toolbar__sort">
+          <span class="sort-label">Ordenar por:</span>
+          <select class="sort-select">
+            <option>Relevancia</option>
+            <option>Precio: menor a mayor</option>
+            <option>Precio: mayor a menor</option>
+            <option>Más vendidos</option>
+            <option>Más nuevos</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       GRID DE PRODUCTOS
+       ============================================================ -->
+  <section class="cat-products">
+    <div class="container">
+      <div class="cat-products__grid">
+
+        <!-- Producto 1: Manzanas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img
+              src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=500&q=80&fit=crop"
+              alt="Manzanas Rojas Premium"
+              class="cat-product-card__img"
+              loading="lazy"
+            >
+            <div class="cat-product-card__badges">
+              <span class="badge badge--popular">Popular</span>
+              <span class="badge badge--offer">-30%</span>
+            </div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn" title="Agregar a favoritos">🤍</button>
+              <button class="quick-action-btn" title="Vista rápida">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Importada</span>
+            <h3 class="cat-product-card__name">Manzanas Rojas Premium</h3>
+            <div class="cat-product-card__rating">
+              <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+              <span class="rating-count">(128 reseñas)</span>
+            </div>
+            <p class="cat-product-card__desc">Manzanas rojas importadas de Washington, crujientes, jugosas y de sabor dulce excepcional. Perfectas para comer solas o en ensaladas. Sin pesticidas artificiales.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q5.00</span>
+                <span class="cat-product-card__price-old">Q7.50</span>
+              </div>
+              <button class="cat-product-card__add-btn"
+                data-add-cart
+                data-product-id="f001"
+                data-product-name="Manzanas Rojas Premium"
+                data-product-price="5.00"
+                data-product-image="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80">
+                🛒 Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2: Bananos -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img
+              src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500&q=80&fit=crop"
+              alt="Bananos Maduros"
+              class="cat-product-card__img"
+              loading="lazy"
+            >
+            <div class="cat-product-card__badges">
+              <span class="badge badge--organic">Orgánico</span>
+            </div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn" title="Agregar a favoritos">🤍</button>
+              <button class="quick-action-btn" title="Vista rápida">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Nacional</span>
+            <h3 class="cat-product-card__name">Bananos Orgánicos</h3>
+            <div class="cat-product-card__rating">
+              <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+              <span class="rating-count">(95 reseñas)</span>
+            </div>
+            <p class="cat-product-card__desc">Manojo de bananos tropicales maduros cultivados orgánicamente en Guatemala. Ricos en potasio, vitamina B6 y fibra natural. Ideales para el desayuno y batidos.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q8.00</span>
+              </div>
+              <button class="cat-product-card__add-btn"
+                data-add-cart
+                data-product-id="f002"
+                data-product-name="Bananos Orgánicos"
+                data-product-price="8.00"
+                data-product-image="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&q=80">
+                🛒 Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3: Uvas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img
+              src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=500&q=80&fit=crop"
+              alt="Uvas Rojas"
+              class="cat-product-card__img"
+              loading="lazy"
+            >
+            <div class="cat-product-card__badges">
+              <span class="badge badge--new">Nuevo</span>
+            </div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn" title="Agregar a favoritos">🤍</button>
+              <button class="quick-action-btn" title="Vista rápida">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Importada</span>
+            <h3 class="cat-product-card__name">Uvas Rojas sin Semilla</h3>
+            <div class="cat-product-card__rating">
+              <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+              <span class="rating-count">(76 reseñas)</span>
+            </div>
+            <p class="cat-product-card__desc">Racimo de uvas rojas sin semilla, dulces y jugosas. Importadas de Chile, perfectas para picar, ensaladas de frutas o acompañar quesos.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q28.00</span>
+                <span class="cat-product-card__price-old">Q35.00</span>
+              </div>
+              <button class="cat-product-card__add-btn"
+                data-add-cart
+                data-product-id="f003"
+                data-product-name="Uvas Rojas sin Semilla"
+                data-product-price="28.00"
+                data-product-image="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=400&q=80">
+                🛒 Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 4: Naranjas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img
+              src="https://images.unsplash.com/photo-1574688323404-5b1af5e6ffa2?w=500&q=80&fit=crop"
+              alt="Naranjas de Mesa"
+              class="cat-product-card__img"
+              loading="lazy"
+            >
+            <div class="cat-product-card__badges">
+              <span class="badge badge--popular">Popular</span>
+            </div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn" title="Agregar a favoritos">🤍</button>
+              <button class="quick-action-btn" title="Vista rápida">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Nacional</span>
+            <h3 class="cat-product-card__name">Naranjas de Mesa (5 unidades)</h3>
+            <div class="cat-product-card__rating">
+              <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+              <span class="rating-count">(112 reseñas)</span>
+            </div>
+            <p class="cat-product-card__desc">Bolsa de 5 naranjas frescas de mesa, jugosas y llenas de vitamina C. Cultivadas localmente, ideales para jugo natural o consumo directo. Gran fuente de antioxidantes.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q12.00</span>
+              </div>
+              <button class="cat-product-card__add-btn"
+                data-add-cart
+                data-product-id="f004"
+                data-product-name="Naranjas de Mesa (5 und.)"
+                data-product-price="12.00"
+                data-product-image="https://images.unsplash.com/photo-1574688323404-5b1af5e6ffa2?w=400&q=80">
+                🛒 Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 5: Fresas -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img
+              src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=500&q=80&fit=crop"
+              alt="Fresas Frescas"
+              class="cat-product-card__img"
+              loading="lazy"
+            >
+            <div class="cat-product-card__badges">
+              <span class="badge badge--offer">-20%</span>
+            </div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn" title="Agregar a favoritos">🤍</button>
+              <button class="quick-action-btn" title="Vista rápida">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Nacional</span>
+            <h3 class="cat-product-card__name">Fresas Frescas 500g</h3>
+            <div class="cat-product-card__rating">
+              <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+              <span class="rating-count">(89 reseñas)</span>
+            </div>
+            <p class="cat-product-card__desc">Cajita de fresas frescas de temporada 500g. Dulces, aromáticas y deliciosas. Perfectas para postres, batidos, mermeladas o simplemente disfrutarlas solas con crema.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q20.00</span>
+                <span class="cat-product-card__price-old">Q25.00</span>
+              </div>
+              <button class="cat-product-card__add-btn"
+                data-add-cart
+                data-product-id="f005"
+                data-product-name="Fresas Frescas 500g"
+                data-product-price="20.00"
+                data-product-image="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&q=80">
+                🛒 Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 6: Piña -->
+        <article class="cat-product-card">
+          <div class="cat-product-card__img-area">
+            <img
+              src="https://images.unsplash.com/photo-1490885578174-acda8905c2c6?w=500&q=80&fit=crop"
+              alt="Piña Tropical"
+              class="cat-product-card__img"
+              loading="lazy"
+            >
+            <div class="cat-product-card__badges">
+              <span class="badge badge--organic">Orgánico</span>
+              <span class="badge badge--popular">Popular</span>
+            </div>
+            <div class="cat-product-card__quick-actions">
+              <button class="quick-action-btn" title="Agregar a favoritos">🤍</button>
+              <button class="quick-action-btn" title="Vista rápida">👁</button>
+            </div>
+          </div>
+          <div class="cat-product-card__body">
+            <span class="cat-product-card__category-tag">Nacional Orgánica</span>
+            <h3 class="cat-product-card__name">Piña Tropical Entera</h3>
+            <div class="cat-product-card__rating">
+              <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+              <span class="rating-count">(143 reseñas)</span>
+            </div>
+            <p class="cat-product-card__desc">Piña tropical guatemalteca entera, dulce, jugosa y aromática. Rica en bromelina, vitamina C y fibra. Cosechada en el punto exacto de madurez para garantizar su sabor excepcional.</p>
+            <div class="cat-product-card__footer">
+              <div class="cat-product-card__prices">
+                <span class="cat-product-card__price-current">Q18.00</span>
+                <span class="cat-product-card__price-old">Q22.00</span>
+              </div>
+              <button class="cat-product-card__add-btn"
+                data-add-cart
+                data-product-id="f006"
+                data-product-name="Piña Tropical Entera"
+                data-product-price="18.00"
+                data-product-image="https://images.unsplash.com/photo-1490885578174-acda8905c2c6?w=400&q=80">
+                🛒 Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA -->
+  <section class="cat-cta">
+    <div class="container">
+      <div class="cat-cta__box">
+        <h2 class="cat-cta__title">¿Listo para comprar?</h2>
+        <p class="cat-cta__desc">Revisa tu carrito o continúa explorando otras categorías</p>
+        <div class="cat-cta__actions">
+          <a href="carrito.html" class="btn btn--primary btn--lg">🛒 Ver carrito</a>
+          <a href="index.html"   class="btn btn--outline btn--lg">← Seguir comprando</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-icon">🛒</div>
+          <h3 class="footer__brand-name">FreshMart</h3>
+          <p class="footer__brand-desc">Tu supermercado de confianza. Productos frescos, precios justos y la mejor experiencia de compra para toda tu familia.</p>
+          <div class="footer__social">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📸</a>
+            <a href="#" class="social-link">🐦</a>
+            <a href="#" class="social-link">💬</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Links Rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html"   class="footer__link">Inicio</a></li>
+            <li><a href="frutas.html"  class="footer__link">Frutas</a></li>
+            <li><a href="bebidas.html" class="footer__link">Bebidas</a></li>
+            <li><a href="lacteos.html" class="footer__link">Lácteos</a></li>
+            <li><a href="snacks.html"  class="footer__link">Snacks</a></li>
+            <li><a href="carrito.html" class="footer__link">Carrito</a></li>
+            <li><a href="perfil.html"  class="footer__link">Mi Perfil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Información</h4>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Sobre nosotros</a></li>
+            <li><a href="#" class="footer__link">Política de privacidad</a></li>
+            <li><a href="#" class="footer__link">Términos y condiciones</a></li>
+            <li><a href="#" class="footer__link">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📍</span><span>5a Av. 14-55, Zona 10, Guatemala</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📞</span><span>+502 2345-6789</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📧</span><span>info@freshmart.gt</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">🕒</span><span>Lun–Sáb: 7am – 9pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2025 FreshMart. Todos los derechos reservados.</p>
+          <div class="footer__team">
+            <p class="footer__team-title">👨‍🎓 Integrantes del Grupo:</p>
+            <div class="footer__team-member"><span>Jorge Daniel Marroquín Ochoa </span><span class="carnet">Carné: 3190-26-19386</span></div>
+            <div class="footer__team-member"><span>Pilar de los Angeles Rasique Salazar</span><span class="carnet">Carné: 3190-26-26966</span></div>
+            <div class="footer__team-member"><span>Anthony Josimar Barahona Escobar</span><span class="carnet">Carné: 3190-26-25937</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
